@@ -2,7 +2,7 @@
   "name": "jp-typeset",
   "version": "0.1.0",
   "description": "CSS presets for Japanese typography",
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "keywords": [
     "css",
     "japanese",
@@ -78,12 +78,12 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@playwright/test": "1.65.2",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "lightningcss-cli": "1.33.0",
     "prettier": "3.10.2",
     "stylelint": "18.2.0",
     "stylelint-config-standard": "41.1.0",
     "typescript": "7.0.2",
-    "vite": "8.4.1"
+    "vite": "8.4.2"
   }
 }
