@@ -5,7 +5,7 @@ CSS presets for Japanese typography.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/jp-typeset.git
+git clone https://github.com/34dipity/jp-typeset.git
 cd jp-typeset
 docker compose build
 docker compose run --rm dev pnpm install --frozen-lockfile
