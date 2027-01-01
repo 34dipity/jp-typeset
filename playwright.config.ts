@@ -11,6 +11,7 @@ export default defineConfig({
   forbidOnly: isCi,
   retries: isCi ? 2 : 0,
   reporter: 'list',
+  ignoreSnapshots: process.platform !== 'linux',
   expect: {
     toHaveScreenshot: { maxDiffPixelRatio: 0.02 },
   },

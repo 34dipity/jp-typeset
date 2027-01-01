@@ -19,3 +19,8 @@ test('テスト用サーバー: 他のサーバーが応答するポートでは
   other.close()
   assert.match(output, /is already used/)
 })
+
+test('画像の比較: 基準画像があるLinuxでのみ行う', async () => {
+  const { default: config } = await import(CONFIG.href)
+  assert.equal(config.ignoreSnapshots, process.platform !== 'linux')
+})
