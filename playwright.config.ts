@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test'
 
-const PORT = 4173
+const PORT = 14173
 const SERVER_START_TIMEOUT_MS = 120_000
 const baseUrl = `http://localhost:${PORT}`
 const isCi = Boolean(process.env['CI'])
@@ -26,7 +26,7 @@ export default defineConfig({
   webServer: {
     command: `pnpm exec vite --port ${PORT} --strictPort`,
     url: `${baseUrl}/demo/index.html`,
-    reuseExistingServer: !isCi,
+    reuseExistingServer: false,
     timeout: SERVER_START_TIMEOUT_MS,
   },
   projects: [
